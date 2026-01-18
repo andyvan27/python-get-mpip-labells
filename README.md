@@ -1,5 +1,3 @@
-# Python script getting MPIP Labels
-
 ## Overview
 Sample Python script getting MPIP labels
 
